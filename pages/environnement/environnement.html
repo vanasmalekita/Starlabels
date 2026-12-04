@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Environment — Star Labels | Waste management and recovery</title>
+  <meta name="description" content="Discover Star Labels' environmental approach: waste management, collection, recovery and valorization. A concrete example: transforming pouch waste into solid ropes." />
+  <meta name="theme-color" content="#0d0d0f" />
+  <meta property="og:title" content="Environment — Star Labels" />
+  <meta property="og:description" content="Waste management, recovery and valorization: a responsible approach in action." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/global.css" />
+  <link rel="stylesheet" href="environnement.css" />
+</head>
+<body class="environnement-page">
+
+  <!-- ============ HEADER ============ -->
+  <header class="env-header" id="envHeader">
+    <div class="container env-header__inner">
+      <a href="../../index.html" class="brand" aria-label="Star Labels — accueil">
+        <img
+          src="../../assets/images/logo.png"
+          alt="Star Labels"
+          class="brand-logo"
+          width="160"
+          height="48"
+          loading="eager"
+          decoding="async"
+        />
+      </a>
+
+      <nav class="env-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../entreprise/entreprise.html">Company</a></li>
+          <li><a href="../solutions/solutions.html">Solutions</a></li>
+          <li><a href="../processus/processus.html">Process</a></li>
+          <li><a href="../qualite/qualite.html">Quality</a></li>
+          <li><a href="environnement.html" class="active" aria-current="page">Environment</a></li>
+        </ul>
+      </nav>
+
+      <a href="../contact/contact.html" class="env-btn env-btn--primary env-btn--header">Contact us</a>
+
+      <button class="env-nav-toggle" id="envNavToggle" aria-label="Open menu" aria-expanded="false" aria-controls="envMobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="env-mobile-nav" id="envMobileNav" aria-hidden="true">
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../entreprise/entreprise.html">Company</a></li>
+        <li><a href="../solutions/solutions.html">Solutions</a></li>
+        <li><a href="../processus/processus.html">Process</a></li>
+        <li><a href="../qualite/qualite.html">Quality</a></li>
+        <li><a href="environnement.html" class="active" aria-current="page">Environment</a></li>
+        <li><a href="../contact/contact.html" class="env-btn env-btn--primary">Contact us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ SECTION 01 — HERO ============ -->
+    <section class="env-hero" aria-labelledby="env-hero-title">
+      <div class="env-hero__bg" aria-hidden="true">
+        <div class="env-hero__grid"></div>
+        <div class="env-hero__glow"></div>
+        <!-- Decorative flow: material → transformation → new material -->
+        <svg class="env-hero__flow" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="envFlowGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#e11d2a" stop-opacity="0"/>
+              <stop offset="50%" stop-color="#e11d2a" stop-opacity="0.7"/>
+              <stop offset="100%" stop-color="#e11d2a" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <path d="M50,300 C300,150 500,450 700,300 S1000,150 1150,300" fill="none" stroke="url(#envFlowGrad)" stroke-width="1.5"/>
+          <path d="M50,320 C300,170 500,470 700,320 S1000,170 1150,320" fill="none" stroke="url(#envFlowGrad)" stroke-width="1"/>
+          <path d="M50,280 C300,130 500,430 700,280 S1000,130 1150,280" fill="none" stroke="url(#envFlowGrad)" stroke-width="1"/>
+        </svg>
+      </div>
+
+      <div class="container env-hero__inner">
+        <div class="env-hero__meta">
+          <span class="env-kicker">Environment</span>
+          <span class="env-hero__index">Waste management & recovery</span>
+        </div>
+
+        <div class="env-hero__grid-2">
+          <div class="env-hero__text">
+            <h1 id="env-hero-title" class="env-hero__title">
+              Turning<br />
+              material<br />
+              <span class="accent">into a resource</span>.
+            </h1>
+            <p class="env-hero__lead">
+              Collect, recover, add value. Star Labels integrates waste
+              management into its organization, with the goal of limiting
+              pollution and transforming certain materials from its activity
+              whenever a solution exists.
+            </p>
+
+            <ul class="env-hero__signals">
+              <li>
+                <span class="env-hero__signal-num">01</span>
+                <span>Internal collection</span>
+              </li>
+              <li>
+                <span class="env-hero__signal-num">02</span>
+                <span>Recovery</span>
+              </li>
+              <li>
+                <span class="env-hero__signal-num">03</span>
+                <span>Valorization</span>
+              </li>
+            </ul>
+
+            <a href="#demarche" class="env-hero__scroll">
+              <span>Discover the approach</span>
+              <span class="env-hero__scroll-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4v14M6 12l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+            </a>
+          </div>
+
+          <!-- IMAGE PLACEHOLDER: ENVIRONMENT HERO -->
+          <figure class="env-figure env-figure--hero" data-reveal>
+            <div class="env-figure__inner">
+              <img src="../../assets/images/environnement/environnement-hero.jpg"
+                   alt="Industrial environment — waste management approach"
+                   width="900" height="1100" loading="eager" />
+            </div>
+            <figcaption>Industrial environment — Star Labels</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 02 — OUR APPROACH ============ -->
+    <section class="env-demarche" id="demarche" aria-labelledby="demarche-title">
+      <div class="container">
+        <header class="env-section-head" data-reveal>
+          <span class="env-kicker">Our approach</span>
+          <h2 id="demarche-title" class="env-h2">
+            Management<br />designed at the source.
+          </h2>
+          <p class="env-section-sub">
+            Waste management is part of the plant's organization.
+            Collection, grouping and recovery are designed to limit
+            poorly managed waste and reduce pollution.
+          </p>
+        </header>
+
+        <div class="env-demarche__grid">
+          <article class="env-card env-card--collect" data-reveal>
+            <span class="env-card__num">01</span>
+            <div class="env-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="26" height="26"><path d="M6 10h20l-2 16H8L6 10zM11 10V7a5 5 0 0 1 10 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </div>
+            <h3>Collection</h3>
+            <p>Waste generated by the activity is collected within the plant according to the organization in place.</p>
+          </article>
+          <article class="env-card env-card--regroup" data-reveal>
+            <span class="env-card__num">02</span>
+            <div class="env-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="26" height="26"><path d="M6 26V14l10-8 10 8v12" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 26v-8h8v8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </div>
+            <h3>Grouping</h3>
+            <p>Materials are grouped to allow further processing and to facilitate internal logistics.</p>
+          </article>
+          <article class="env-card env-card--valo" data-reveal>
+            <span class="env-card__num">03</span>
+            <div class="env-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" width="26" height="26"><path d="M6 16a10 10 0 0 1 17-7l3-3v8h-8l3-3M26 16a10 10 0 0 1-17 7l-3 3v-8h8l-3 3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </div>
+            <h3>Valorization</h3>
+            <p>Where a solution exists, certain materials are recovered and integrated into a valorization process.</p>
+          </article>
+        </div>
+
+        <!-- IMAGE PLACEHOLDER: GENERAL PRODUCTION ENVIRONMENT -->
+        <figure class="env-figure env-figure--wide" data-reveal>
+          <div class="env-figure__inner">
+            <img src="../../assets/images/environnement/environnement-production.jpg"
+                 alt="General production environment"
+                 width="1600" height="700" loading="lazy" />
+          </div>
+          <figcaption>Production environment — Star Labels</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 03 — WASTE MANAGEMENT ============ -->
+    <section class="env-gestion" aria-labelledby="gestion-title">
+      <div class="container">
+        <div class="env-gestion__grid">
+          <div class="env-gestion__text" data-reveal>
+            <span class="env-kicker">Waste management</span>
+            <h2 id="gestion-title" class="env-h2">
+              A department<br />dedicated to collection.
+            </h2>
+            <p class="env-gestion__lead">
+              Within the plant, waste collection and management rely on a
+              dedicated organization. This approach helps limit poorly
+              managed waste and promotes the recovery of certain materials.
+            </p>
+            <p>
+              The principle is simple: collect waste in a structured way,
+              group it, then direct it toward recovery or valorization
+              when a suitable solution exists.
+            </p>
+            <ul class="env-gestion__list">
+              <li><span aria-hidden="true">01</span> Dedicated internal organization</li>
+              <li><span aria-hidden="true">02</span> Reduction of poorly managed waste</li>
+              <li><span aria-hidden="true">03</span> Material recovery</li>
+            </ul>
+          </div>
+
+          <div class="env-gestion__visual" data-reveal>
+            <!-- IMAGE PLACEHOLDER: WASTE COLLECTION -->
+            <figure class="env-figure env-figure--collect">
+              <div class="env-figure__inner">
+                <img src="../../assets/images/environnement/environnement-collecte.jpg"
+                     alt="Waste collection within the plant"
+                     width="900" height="1100" loading="lazy" />
+              </div>
+              <figcaption>Waste collection — internal organization</figcaption>
+            </figure>
+            <div class="env-gestion__badge" aria-hidden="true">
+              <span>Collect</span>
+              <span class="env-gestion__badge-dot"></span>
+              <span>Group</span>
+              <span class="env-gestion__badge-dot"></span>
+              <span>Valorize</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 04 — TRANSFORMATION (CORE OF THE PAGE) ============ -->
+    <section class="env-transformation" id="transformation" aria-labelledby="transfo-title">
+      <div class="container">
+        <header class="env-section-head env-section-head--light" data-reveal>
+          <span class="env-kicker env-kicker--light">From material to valorized product</span>
+          <h2 id="transfo-title" class="env-h2 env-h2--light">
+            From pouch waste<br />to <span class="accent">solid ropes</span>.
+          </h2>
+          <p class="env-section-sub env-section-sub--light">
+            A concrete example of valorization: pouch waste is collected,
+            then fed into a machine that transforms it into solid ropes.
+            These ropes can then be sold on the market.
+          </p>
+        </header>
+
+        <!-- ==== TRANSFORMATION ANIMATION ==== -->
+        <div class="env-transfo" id="envTransfo">
+
+          <!-- Progress bar -->
+          <div class="env-transfo__progress" aria-hidden="true">
+            <div class="env-transfo__progress-bar" id="envTransfoBar"></div>
+          </div>
+
+          <!-- STEP 01 — POUCH WASTE -->
+          <article class="env-transfo__step env-transfo__step--input" data-transfo-step="1" aria-labelledby="transfo-step1-title">
+            <div class="env-transfo__num" aria-hidden="true">01</div>
+            <div class="env-transfo__media">
+              <!-- IMAGE PLACEHOLDER: POUCH WASTE -->
+              <figure class="env-figure env-figure--transfo">
+                <div class="env-figure__inner">
+                  <img src="../../assets/images/environnement/environnement-dechets-sachets.jpg"
+                       alt="Collected pouch waste"
+                       width="1000" height="750" loading="lazy" />
+                </div>
+                <figcaption>Pouch waste — recovered material</figcaption>
+              </figure>
+            </div>
+            <div class="env-transfo__body">
+              <span class="env-transfo__kicker">Step 01 — Material</span>
+              <h3 id="transfo-step1-title" class="env-transfo__title">Pouch waste</h3>
+              <p>
+                Pouch waste is collected within the activity.
+                It constitutes the raw material of this valorization
+                approach.
+              </p>
+            </div>
+          </article>
+
+          <!-- STEP 02 — TRANSFORMATION -->
+          <article class="env-transfo__step env-transfo__step--process" data-transfo-step="2" aria-labelledby="transfo-step2-title">
+            <div class="env-transfo__num" aria-hidden="true">02</div>
+            <div class="env-transfo__media">
+              <!-- IMAGE PLACEHOLDER: TRANSFORMATION MACHINE -->
+              <figure class="env-figure env-figure--transfo env-figure--machine">
+                <div class="env-figure__inner">
+                  <img src="../../assets/images/environnement/environnement-machine.jpg"
+                       alt="Machine transforming pouch waste"
+                       width="1000" height="750" loading="lazy" />
+                </div>
+                <figcaption>Transformation — dedicated machine</figcaption>
+              </figure>
+            </div>
+            <div class="env-transfo__body">
+              <span class="env-transfo__kicker">Step 02 — Transformation</span>
+              <h3 id="transfo-step2-title" class="env-transfo__title">Transformation</h3>
+              <p>
+                The recovered material is fed into a machine that
+                transforms it. This process gives a second use to waste
+                generated by the activity.
+              </p>
+            </div>
+          </article>
+
+          <!-- STEP 03 — SOLID ROPE -->
+          <article class="env-transfo__step env-transfo__step--output" data-transfo-step="3" aria-labelledby="transfo-step3-title">
+            <div class="env-transfo__num" aria-hidden="true">03</div>
+            <div class="env-transfo__media">
+              <!-- IMAGE PLACEHOLDER: RESULTING ROPE -->
+              <figure class="env-figure env-figure--transfo env-figure--cord">
+                <div class="env-figure__inner">
+                  <img src="../../assets/images/environnement/environnement-corde.jpg"
+                       alt="Solid rope obtained after transformation"
+                       width="1000" height="750" loading="lazy" />
+                </div>
+                <figcaption>Solid rope — resulting output</figcaption>
+              </figure>
+            </div>
+            <div class="env-transfo__body">
+              <span class="env-transfo__kicker">Step 03 — New material</span>
+              <h3 id="transfo-step3-title" class="env-transfo__title">Solid rope</h3>
+              <p>
+                The transformation results in a solid rope. The original
+                waste becomes a new material, with its own utility
+                and a new value.
+              </p>
+            </div>
+          </article>
+
+          <!-- STEP 04 — VALORIZATION / COMMERCIALIZATION -->
+          <article class="env-transfo__step env-transfo__step--valorisation" data-transfo-step="4" aria-labelledby="transfo-step4-title">
+            <div class="env-transfo__num" aria-hidden="true">04</div>
+            <div class="env-transfo__media">
+              <!-- IMAGE PLACEHOLDER: VALORIZATION -->
+              <figure class="env-figure env-figure--transfo">
+                <div class="env-figure__inner">
+                  <img src="../../assets/images/environnement/environnement-valorisation.jpg"
+                       alt="Valorization and commercialization of the solid rope"
+                       width="1000" height="750" loading="lazy" />
+                </div>
+                <figcaption>Valorization — commercialization</figcaption>
+              </figure>
+            </div>
+            <div class="env-transfo__body">
+              <span class="env-transfo__kicker">Step 04 — Valorization</span>
+              <h3 id="transfo-step4-title" class="env-transfo__title">Valorization</h3>
+              <p>
+                The resulting solid ropes can be sold on the market.
+                The material from waste thus finds a second life
+                within a valorization circuit.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- ==== VISUAL SUMMARY ==== -->
+        <div class="env-transfo__summary" data-reveal>
+          <div class="env-transfo__summary-flow">
+            <span class="env-transfo__summary-item">Pouch waste</span>
+            <span class="env-transfo__summary-arrow" aria-hidden="true">→</span>
+            <span class="env-transfo__summary-item">Machine</span>
+            <span class="env-transfo__summary-arrow" aria-hidden="true">→</span>
+            <span class="env-transfo__summary-item">Solid rope</span>
+            <span class="env-transfo__summary-arrow" aria-hidden="true">→</span>
+            <span class="env-transfo__summary-item env-transfo__summary-item--final">Valorization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 05 — VISION ============ -->
+    <section class="env-vision" aria-labelledby="vision-title">
+      <div class="container env-vision__inner" data-reveal>
+        <span class="env-kicker">Our vision</span>
+        <h2 id="vision-title" class="env-h2">
+          Continuing<br />the approach.
+        </h2>
+        <p class="env-vision__lead">
+          Star Labels' environmental approach is part of a continuous
+          effort: better managing waste, promoting recovery where a
+          solution exists, and valorizing certain materials generated
+          by the activity.
+        </p>
+        <ul class="env-vision__pillars">
+          <li>
+            <span class="env-vision__num">01</span>
+            <div>
+              <strong>Management</strong>
+              <p>Organizing the collection and grouping of waste.</p>
+            </div>
+          </li>
+          <li>
+            <span class="env-vision__num">02</span>
+            <div>
+              <strong>Recovery</strong>
+              <p>Identifying materials that can be reintroduced.</p>
+            </div>
+          </li>
+          <li>
+            <span class="env-vision__num">03</span>
+            <div>
+              <strong>Valorization</strong>
+              <p>Transforming a material from waste into a useful resource.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SECTION 06 — CONCLUSION ============ -->
+    <section class="env-conclusion" aria-labelledby="conclusion-title">
+      <div class="container env-conclusion__inner" data-reveal>
+        <span class="env-kicker env-kicker--light">Conclusion</span>
+        <h2 id="conclusion-title" class="env-conclusion__title">
+          A material from waste<br />
+          can become <span class="accent">a useful resource</span>.
+        </h2>
+        <p class="env-conclusion__text">
+          Where a valorization solution exists, a material from waste
+          can be transformed into a new useful material. This approach
+          is part of Star Labels' environmental commitment.
+        </p>
+        <div class="env-conclusion__actions">
+          <a href="../processus/processus.html" class="env-btn env-btn--ghost env-btn--lg">Discover the process</a>
+          <a href="../contact/contact.html" class="env-btn env-btn--primary env-btn--lg">Contact us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="env-footer">
+    <div class="container env-footer__grid">
+      <div class="env-footer__brand">
+        <a href="../../index.html" class="env-brand env-brand--footer">
+          <span class="env-brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24"><path d="M16 2l3.6 8.4L28 12l-6.6 5.6L23.4 26 16 21.4 8.6 26l2-8.4L4 12l8.4-1.6z" fill="currentColor"/></svg>
+          </span>
+          <span class="env-brand__text">Star<em>Labels</em></span>
+        </a>
+        <p>Precision printing, labels and packaging for demanding brands.</p>
+      </div>
+
+      <nav class="env-footer__col" aria-label="Footer navigation — Company">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../entreprise/entreprise.html">About</a></li>
+          <li><a href="../processus/processus.html">Process</a></li>
+          <li><a href="../qualite/qualite.html">Quality</a></li>
+          <li><a href="environnement.html">Environment</a></li>
+        </ul>
+      </nav>
+
+      <nav class="env-footer__col" aria-label="Footer navigation — Solutions">
+        <h4>Solutions</h4>
+        <ul>
+          <li><a href="../solutions/solutions.html">Labels & tags</a></li>
+          <li><a href="../solutions/solutions.html">Packaging & films</a></li>
+          <li><a href="../solutions/solutions.html">Custom pouches</a></li>
+          <li><a href="../solutions/solutions.html">Custom</a></li>
+        </ul>
+      </nav>
+
+      <div class="env-footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="../contact/contact.html">Contact form</a></li>
+          <li><a href="mailto:contact@starlabels.com">contact@starlabels.com</a></li>
+          <li><a href="../contact/contact.html">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container env-footer__bottom">
+      <p>© <span id="envYear"></span> Star Labels. All rights reserved.</p>
+      <p class="env-footer__legal">
+        <a href="#">Legal notice</a>
+        <a href="#">Privacy</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="environnement.js" defer></script>
+</body>
+</html>

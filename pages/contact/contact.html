@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Star Labels | Let's talk about your project</title>
+  <meta name="description" content="Contact Star Labels for your printing, labels, tags and packaging projects. Contact form, details and professional exchanges." />
+  <meta name="theme-color" content="#0d0d0f" />
+  <meta property="og:title" content="Contact — Star Labels" />
+  <meta property="og:description" content="Let's talk about your printing, label or packaging project." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/global.css" />
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body class="contact-page">
+
+  <!-- ============ HEADER (UNCHANGED) ============ -->
+  <header class="contact-header" id="contactHeader">
+    <div class="container contact-header__inner">
+      <a href="../../index.html" class="brand" aria-label="Star Labels — accueil">
+        <img
+          src="../../assets/images/logo.png"
+          alt="Star Labels"
+          class="brand-logo"
+          width="160"
+          height="48"
+          loading="eager"
+          decoding="async"
+        />
+      </a>
+
+      <nav class="contact-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../entreprise/entreprise.html">Company</a></li>
+          <li><a href="../solutions/solutions.html">Solutions</a></li>
+          <li><a href="../processus/processus.html">Process</a></li>
+          <li><a href="../qualite/qualite.html">Quality</a></li>
+          <li><a href="../environnement/environnement.html">Environment</a></li>
+        </ul>
+      </nav>
+
+      <a href="contact.html" class="contact-btn contact-btn--primary contact-btn--header active" aria-current="page">Contact</a>
+
+      <button class="contact-nav-toggle" id="contactNavToggle" aria-label="Open menu" aria-expanded="false" aria-controls="contactMobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="contact-mobile-nav" id="contactMobileNav" aria-hidden="true">
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../entreprise/entreprise.html">Company</a></li>
+        <li><a href="../solutions/solutions.html">Solutions</a></li>
+        <li><a href="../processus/processus.html">Process</a></li>
+        <li><a href="../qualite/qualite.html">Quality</a></li>
+        <li><a href="../environnement/environnement.html">Environment</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============ CONTACT PAGE CONTENT ============ -->
+  <main class="contact-main-content" id="contactMain">
+
+    <!-- =====================================================
+         EDITORIAL HERO — asymmetric split composition
+         ===================================================== -->
+    <section class="cx-hero" aria-labelledby="cx-hero-title">
+      <div class="cx-hero__bg" aria-hidden="true">
+        <div class="cx-hero__grid"></div>
+        <div class="cx-hero__glow"></div>
+      </div>
+
+      <div class="container cx-hero__inner">
+        <p class="cx-eyebrow" data-reveal>
+          <span class="cx-eyebrow__dot"></span>
+          Contact — Let's talk
+        </p>
+
+        <div class="cx-hero__split">
+
+          <!-- Left column: monumental title -->
+          <div class="cx-hero__lead-col">
+            <h1 class="cx-hero__title" id="cx-hero-title">
+              <span data-reveal>Let's talk about</span>
+              <span data-reveal class="cx-hero__title-accent">your project.</span>
+            </h1>
+            <p class="cx-hero__lead" data-reveal>
+              A question, a printing need, a quote request?
+              Write to us: our team will get back to you as soon as possible.
+            </p>
+          </div>
+
+          <!-- Right column: quick contact block -->
+          <aside class="cx-quick" aria-label="Quick contacts" data-reveal>
+            <span class="cx-quick__label">Direct access</span>
+            <ul class="cx-quick__list">
+              <li>
+                <a href="#formulaire" class="cx-quick__item">
+                  <span class="cx-quick__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 6h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                  </span>
+                  <span class="cx-quick__body">
+                    <span class="cx-quick__kicker">Form</span>
+                    <span class="cx-quick__title">Write a message</span>
+                  </span>
+                  <span class="cx-quick__arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+              <li>
+                <a href="#coordonnees" class="cx-quick__item">
+                  <span class="cx-quick__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 4h4l2 5-3 2a11 11 0 0 0 5 5l2-3 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+                  </span>
+                  <span class="cx-quick__body">
+                    <span class="cx-quick__kicker">Details</span>
+                    <span class="cx-quick__title">Get in touch</span>
+                  </span>
+                  <span class="cx-quick__arrow" aria-hidden="true">→</span>
+                </a>
+              </li>
+            </ul>
+            <p class="cx-quick__note">Response as soon as possible.</p>
+          </aside>
+        </div>
+
+        <!-- Horizontal visual integrated into the hero -->
+        <figure class="cx-hero__visual" data-reveal>
+          <div class="cx-hero__visual-inner">
+            <img src="../../assets/images/contact/contact-visuel.jpg"
+                 alt="Illustration visual for getting in touch"
+                 width="1600" height="700" loading="eager" />
+          </div>
+          <figcaption>
+            <span>Get in touch</span>
+            <span>Star Labels</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         DETAILS + FORM
+         ===================================================== -->
+    <section class="cx-exchange" id="formulaire" aria-labelledby="cx-exchange-title">
+      <div class="container cx-exchange__grid">
+
+        <!-- -------- INFO / DETAILS ZONE -------- -->
+        <aside class="cx-infos" id="coordonnees" aria-labelledby="cx-infos-title">
+          <header class="cx-infos__head" data-reveal>
+            <span class="cx-chapter-tag">
+              <span class="cx-chapter-tag__num">01</span>
+              <span class="cx-chapter-tag__label">Details</span>
+            </span>
+            <h2 class="cx-h2" id="cx-infos-title">Get in touch.</h2>
+            <p class="cx-infos__lead">
+              The information below is configured by Star Labels.
+              Unconfirmed items are not displayed.
+            </p>
+          </header>
+
+          <ul class="cx-coords" id="contactCoords" data-reveal>
+            <!-- Valid entries are injected here by contact.js -->
+          </ul>
+
+          <div class="cx-socials" data-reveal>
+            <h3 class="cx-infos__subtitle">Follow us</h3>
+            <ul class="cx-socials__list" id="contactSocials">
+              <!-- Entries injected by contact.js -->
+            </ul>
+            <p class="cx-socials__note" id="contactSocialsEmpty" hidden>
+              Official links will be published soon.
+            </p>
+          </div>
+
+          <div class="cx-infos__note" data-reveal>
+            <span class="cx-infos__note-mark" aria-hidden="true">!</span>
+            <p>
+              <strong>Good to know:</strong> for detailed requests
+              (quotes, dimensions, quantities), please use the form opposite.
+            </p>
+          </div>
+        </aside>
+
+        <!-- -------- FORM ZONE -------- -->
+        <div class="cx-form-wrap">
+          <header class="cx-form-head" data-reveal>
+            <span class="cx-chapter-tag">
+              <span class="cx-chapter-tag__num">02</span>
+              <span class="cx-chapter-tag__label">Form</span>
+            </span>
+            <h2 class="cx-h2" id="cx-exchange-title">Write to us.</h2>
+            <p class="cx-form-head__lead">
+              All fields marked <span aria-hidden="true">*</span>
+              <span class="sr-only">star</span> are required.
+            </p>
+          </header>
+
+          <div class="cx-alert" id="contactAlert" role="status" aria-live="polite" hidden></div>
+
+          <form
+            class="cx-form"
+            id="contactForm"
+            method="POST"
+            action="../../backend/contact/send-message.php"
+            novalidate
+            data-reveal
+          >
+            <div class="cx-hp" aria-hidden="true">
+              <label for="contact-website">Website</label>
+              <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <input type="hidden" name="form_token" id="contactFormToken" value="" />
+            <input type="hidden" name="form_started_at" id="contactFormStartedAt" value="" />
+
+            <!-- Group 1: visitor information -->
+            <fieldset class="cx-fieldset">
+              <legend class="cx-legend">
+                <span class="cx-legend__num">01</span>
+                <span class="cx-legend__text">Your information</span>
+              </legend>
+
+              <div class="cx-row">
+                <div class="cx-field">
+                  <label for="contact-name">Full name <span class="cx-req" aria-hidden="true">*</span></label>
+                  <input type="text" id="contact-name" name="name" required autocomplete="name" maxlength="120" placeholder="Your first and last name" />
+                  <p class="cx-error" data-error-for="name" role="alert" hidden></p>
+                </div>
+
+                <div class="cx-field">
+                  <label for="contact-company">Company</label>
+                  <input type="text" id="contact-company" name="company" autocomplete="organization" maxlength="120" placeholder="Your company name (optional)" />
+                  <p class="cx-error" data-error-for="company" role="alert" hidden></p>
+                </div>
+              </div>
+
+              <div class="cx-row">
+                <div class="cx-field">
+                  <label for="contact-email">Email address <span class="cx-req" aria-hidden="true">*</span></label>
+                  <input type="email" id="contact-email" name="email" required autocomplete="email" maxlength="180" placeholder="you@company.com" inputmode="email" />
+                  <p class="cx-error" data-error-for="email" role="alert" hidden></p>
+                </div>
+
+                <div class="cx-field">
+                  <label for="contact-phone">Phone</label>
+                  <input type="tel" id="contact-phone" name="phone" autocomplete="tel" maxlength="40" placeholder="Optional" inputmode="tel" />
+                  <p class="cx-error" data-error-for="phone" role="alert" hidden></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <!-- Group 2: nature of the request -->
+            <fieldset class="cx-fieldset">
+              <legend class="cx-legend">
+                <span class="cx-legend__num">02</span>
+                <span class="cx-legend__text">Nature of the request</span>
+              </legend>
+
+              <div class="cx-field">
+                <label for="contact-subject-type">Request type <span class="cx-req" aria-hidden="true">*</span></label>
+                <select id="contact-subject-type" name="request_type" required>
+                  <option value="">Select a request type</option>
+                  <option value="devis">Quote request</option>
+                  <option value="etiquettes">Label printing</option>
+                  <option value="emballages">Packaging and pouches</option>
+                  <option value="processus">Information about production processes</option>
+                  <option value="rendez-vous">Meeting request</option>
+                  <option value="autre">Other request</option>
+                </select>
+                <p class="cx-error" data-error-for="request_type" role="alert" hidden></p>
+              </div>
+
+              <div class="cx-field">
+                <label for="contact-subject">Subject <span class="cx-req" aria-hidden="true">*</span></label>
+                <input type="text" id="contact-subject" name="subject" required maxlength="160" placeholder="Summary of your request" />
+                <p class="cx-error" data-error-for="subject" role="alert" hidden></p>
+              </div>
+            </fieldset>
+
+            <!-- Group 3: additional information -->
+            <fieldset class="cx-fieldset">
+              <legend class="cx-legend">
+                <span class="cx-legend__num">03</span>
+                <span class="cx-legend__text">Additional information</span>
+              </legend>
+
+              <div class="cx-row">
+                <div class="cx-field">
+                  <label for="contact-product">Product concerned</label>
+                  <input type="text" id="contact-product" name="product" maxlength="120" placeholder="Optional" />
+                  <p class="cx-error" data-error-for="product" role="alert" hidden></p>
+                </div>
+
+                <div class="cx-field">
+                  <label for="contact-quantity">Approximate quantity</label>
+                  <input type="text" id="contact-quantity" name="quantity" maxlength="60" placeholder="E.g. 5,000 (optional)" inputmode="numeric" />
+                  <p class="cx-error" data-error-for="quantity" role="alert" hidden></p>
+                </div>
+              </div>
+
+              <div class="cx-field">
+                <label for="contact-dimensions">Desired dimensions</label>
+                <input type="text" id="contact-dimensions" name="dimensions" maxlength="120" placeholder="E.g. 100 × 150 mm (optional)" />
+                <p class="cx-error" data-error-for="dimensions" role="alert" hidden></p>
+              </div>
+
+              <div class="cx-field">
+                <label for="contact-details">Quote details / additional precision</label>
+                <textarea id="contact-details" name="details" rows="3" maxlength="2000" placeholder="Optional — useful details for your request"></textarea>
+                <p class="cx-error" data-error-for="details" role="alert" hidden></p>
+              </div>
+            </fieldset>
+
+            <!-- Group 4: message -->
+            <fieldset class="cx-fieldset">
+              <legend class="cx-legend">
+                <span class="cx-legend__num">04</span>
+                <span class="cx-legend__text">Your message</span>
+              </legend>
+
+              <div class="cx-field">
+                <label for="contact-message">Message <span class="cx-req" aria-hidden="true">*</span></label>
+                <textarea id="contact-message" name="message" rows="6" required minlength="10" maxlength="4000" placeholder="Describe your need, your project or your question."></textarea>
+                <div class="cx-field__meta">
+                  <p class="cx-error" data-error-for="message" role="alert" hidden></p>
+                  <span class="cx-counter" id="contactMessageCounter" aria-live="off">0 / 4000</span>
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="cx-field cx-field--checkbox">
+              <label class="cx-checkbox">
+                <input type="checkbox" id="contact-consent" name="consent" required />
+                <span>I agree that my data may be used to process my request. <span class="cx-req" aria-hidden="true">*</span></span>
+              </label>
+              <p class="cx-error" data-error-for="consent" role="alert" hidden></p>
+            </div>
+
+            <div class="cx-form__actions">
+              <button type="submit" class="contact-btn contact-btn--primary cx-submit" id="contactSubmit">
+                <span class="cx-submit__label">Send message</span>
+                <span class="cx-submit__spinner" aria-hidden="true"></span>
+              </button>
+              <p class="cx-form__hint">
+                Response as soon as possible.
+                No confirmation message is displayed if sending fails.
+              </p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER (UNCHANGED) ============ -->
+  <footer class="contact-footer">
+    <div class="container contact-footer__grid">
+      <div class="contact-footer__brand">
+        <a href="../../index.html" class="contact-brand contact-brand--footer">
+          <span class="contact-brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24"><path d="M16 2l3.6 8.4L28 12l-6.6 5.6L23.4 26 16 21.4 8.6 26l2-8.4L4 12l8.4-1.6z" fill="currentColor"/></svg>
+          </span>
+          <span class="contact-brand__text">Star<em>Labels</em></span>
+        </a>
+        <p>Precision printing, labels and packaging for demanding brands.</p>
+      </div>
+
+      <nav class="contact-footer__col" aria-label="Footer navigation — Company">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../entreprise/entreprise.html">About</a></li>
+          <li><a href="../processus/processus.html">Process</a></li>
+          <li><a href="../qualite/qualite.html">Quality</a></li>
+          <li><a href="../environnement/environnement.html">Environment</a></li>
+        </ul>
+      </nav>
+
+      <nav class="contact-footer__col" aria-label="Footer navigation — Solutions">
+        <h4>Solutions</h4>
+        <ul>
+          <li><a href="../solutions/solutions.html">Labels & tags</a></li>
+          <li><a href="../solutions/solutions.html">Packaging & films</a></li>
+          <li><a href="../solutions/solutions.html">Custom pouches</a></li>
+          <li><a href="../solutions/solutions.html">Custom</a></li>
+        </ul>
+      </nav>
+
+      <div class="contact-footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">Contact form</a></li>
+          <li><a href="mailto:contact@starlabels.com">contact@starlabels.com</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container contact-footer__bottom">
+      <p>© <span id="contactYear"></span> Star Labels. All rights reserved.</p>
+      <p class="contact-footer__legal">
+        <a href="#">Legal notice</a>
+        <a href="#">Privacy</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="contact.js" defer></script>
+</body>
+</html>

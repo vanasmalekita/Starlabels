@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Process — Star Labels | From printing to packaging</title>
+  <meta name="description" content="Discover the Star Labels production process: printing, inspection, lamination, rewinding, gluing, slitting, pouching and final packaging. A structured journey, step by step." />
+  <meta name="theme-color" content="#0d0d0f" />
+  <meta property="og:title" content="Process — Star Labels" />
+  <meta property="og:description" content="The Star Labels production journey, from printing to final packaging." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../assets/css/global.css" />
+  <link rel="stylesheet" href="processus.css" />
+</head>
+<body class="processus-page">
+
+  <!-- ============ HEADER (UNCHANGED) ============ -->
+  <header class="processus-header" id="processusHeader">
+    <div class="container processus-header__inner">
+      <a href="../../index.html" class="brand" aria-label="Star Labels — accueil">
+        <img
+          src="../../assets/images/logo.png"
+          alt="Star Labels"
+          class="brand-logo"
+          width="160"
+          height="48"
+          loading="eager"
+          decoding="async"
+        />
+      </a>
+
+      <nav class="processus-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../entreprise/entreprise.html">Company</a></li>
+          <li><a href="../solutions/solutions.html">Solutions</a></li>
+          <li><a href="processus.html" class="active" aria-current="page">Process</a></li>
+          <li><a href="../qualite/qualite.html">Quality</a></li>
+          <li><a href="../environnement/environnement.html">Environment</a></li>
+        </ul>
+      </nav>
+
+      <a href="../contact/contact.html" class="processus-btn processus-btn--primary processus-btn--header">Contact us</a>
+
+      <button class="processus-nav-toggle" id="processusNavToggle" aria-label="Open menu" aria-expanded="false" aria-controls="processusMobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="processus-mobile-nav" id="processusMobileNav" aria-hidden="true">
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../entreprise/entreprise.html">Company</a></li>
+        <li><a href="../solutions/solutions.html">Solutions</a></li>
+        <li><a href="processus.html" class="active" aria-current="page">Process</a></li>
+        <li><a href="../qualite/qualite.html">Quality</a></li>
+        <li><a href="../environnement/environnement.html">Environment</a></li>
+        <li><a href="../contact/contact.html" class="processus-btn processus-btn--primary">Contact us</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ============ PROCESS PAGE CONTENT ============ -->
+  <main class="processus-main-content" id="processusMain">
+
+    <!-- =====================================================
+         HERO — editorial "industrial journey" entry
+         ===================================================== -->
+    <section class="px-hero" aria-labelledby="px-hero-title">
+      <div class="px-hero__bg" aria-hidden="true">
+        <div class="px-hero__grid"></div>
+        <div class="px-hero__glow"></div>
+      </div>
+
+      <div class="container px-hero__inner">
+        <p class="px-eyebrow" data-reveal>
+          <span class="px-eyebrow__dot"></span>
+          Process — From printing to packaging
+        </p>
+
+        <div class="px-hero__split">
+
+          <div class="px-hero__lead-col">
+            <h1 class="px-hero__title" id="px-hero-title">
+              <span data-reveal>Our production</span>
+              <span data-reveal><em>process.</em></span>
+            </h1>
+            <p class="px-hero__lead" data-reveal>
+              Eight structured steps transform printed material into
+              finished products. A precise, controlled journey designed for
+              consistency and quality.
+            </p>
+            <a href="#parcours" class="px-hero__scroll" data-reveal>
+              <span>Discover the journey</span>
+              <span class="px-hero__scroll-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20"><path d="M12 4v14M6 12l6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+              </span>
+            </a>
+          </div>
+
+          <aside class="px-hero__index" data-reveal aria-label="Journey index">
+            <span class="px-hero__index-label">The steps</span>
+            <ol class="px-hero__index-list">
+              <li><a href="#etape-01"><span>01</span> Printing</a></li>
+              <li><a href="#etape-02"><span>02</span> Inspection</a></li>
+              <li><a href="#etape-03"><span>03</span> Lamination</a></li>
+              <li><a href="#etape-04"><span>04</span> Rewinding</a></li>
+              <li><a href="#etape-05"><span>05</span> Gluing</a></li>
+              <li><a href="#etape-06"><span>06</span> Slitting</a></li>
+              <li><a href="#etape-07"><span>07</span> Pouching</a></li>
+              <li><a href="#etape-08"><span>08</span> Packaging</a></li>
+            </ol>
+          </aside>
+        </div>
+
+        <figure class="px-hero__visual" data-reveal>
+          <div class="px-hero__visual-inner">
+            <img src="../../assets/images/processus/processus-hero.jpg"
+                 alt="Overview of the Star Labels production process"
+                 width="1600" height="800" loading="eager" />
+          </div>
+          <figcaption>
+            <span>Overview</span>
+            <span>Production process</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         INTRODUCTION
+         ===================================================== -->
+    <section class="px-intro" aria-labelledby="px-intro-title">
+      <div class="container px-intro__inner" data-reveal>
+        <span class="px-chapter-tag">
+          <span class="px-chapter-tag__num">01</span>
+          <span class="px-chapter-tag__label">How we work</span>
+        </span>
+        <h2 id="px-intro-title" class="px-h2">
+          A structured journey,<br />from material to finished product.
+        </h2>
+        <p class="px-intro__lead">
+          Each product goes through a succession of complementary steps.
+          This journey is designed to preserve quality, ensure smooth
+          progression and guarantee consistency between printing
+          and final packaging.
+        </p>
+        <ul class="px-intro__pillars">
+          <li>
+            <span class="px-intro__num">01–02</span>
+            <div>
+              <strong>Preparation & printing</strong>
+              <p>Printing and first inspection of the printed material.</p>
+            </div>
+          </li>
+          <li>
+            <span class="px-intro__num">03–05</span>
+            <div>
+              <strong>Transformation</strong>
+              <p>Lamination, rewinding and gluing to structure the product.</p>
+            </div>
+          </li>
+          <li>
+            <span class="px-intro__num">06–08</span>
+            <div>
+              <strong>Finalization</strong>
+              <p>Slitting, pouching and final packaging.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         THE JOURNEY — 8 steps
+         ===================================================== -->
+    <section class="px-parcours" id="parcours" aria-labelledby="px-parcours-title">
+
+      <!-- Persistent timeline (desktop) -->
+      <aside class="processus-timeline" aria-label="Journey progress">
+        <div class="processus-timeline__track">
+          <div class="processus-timeline__bar" id="processusTimelineBar"></div>
+          <ul class="processus-timeline__dots">
+            <li data-step="1"><span>01</span></li>
+            <li data-step="2"><span>02</span></li>
+            <li data-step="3"><span>03</span></li>
+            <li data-step="4"><span>04</span></li>
+            <li data-step="5"><span>05</span></li>
+            <li data-step="6"><span>06</span></li>
+            <li data-step="7"><span>07</span></li>
+            <li data-step="8"><span>08</span></li>
+          </ul>
+        </div>
+        <span class="processus-timeline__label" id="processusTimelineLabel">Step 01</span>
+      </aside>
+
+      <div class="container">
+
+        <header class="px-section-head" data-reveal>
+          <span class="px-chapter-tag">
+            <span class="px-chapter-tag__num">02</span>
+            <span class="px-chapter-tag__label">The journey</span>
+          </span>
+          <h2 id="px-parcours-title" class="px-h2">
+            Eight steps,<br />a controlled sequence.
+          </h2>
+          <p class="px-section-sub">
+            Each step has its function. The product evolves, takes shape
+            and is finalized step by step.
+          </p>
+        </header>
+
+        <!-- ===== STEP 01 — PRINTING ===== -->
+        <article class="processus-step processus-step--right px-step px-step--right" id="etape-01" data-step="1" aria-labelledby="step1-title">
+          <div class="processus-step__body px-step__body" data-reveal>
+            <span class="px-step__kicker">Step 01</span>
+            <h3 id="step1-title" class="px-step__title">Printing</h3>
+            <p class="px-step__lead">
+              The printed material receives the graphic and informational
+              elements. This first step lays the foundation of the product.
+            </p>
+            <p class="px-step__text">
+              Printing is carried out in a way that preserves visual consistency
+              and the desired information on the medium. The exact
+              characteristics depend on the project and the client's
+              needs.
+            </p>
+            <ul class="px-step__notes">
+              <li>Graphic foundation of the product</li>
+              <li>Visual and informational consistency</li>
+              <li>Adaptation to medium and project</li>
+            </ul>
+          </div>
+          <div class="processus-step__media px-step__media">
+            <figure class="processus-figure processus-figure--step px-figure px-figure--step" data-reveal>
+              <div class="processus-figure__inner">
+                <img src="../../assets/images/processus/processus-etape-01-impression.jpg"
+                     alt="Printing — step 01 of the production process"
+                     width="1000" height="750" loading="lazy" />
+              </div>
+              <figcaption>Printing — step 01</figcaption>
+            </figure>
+            <span class="px-step__ghost" aria-hidden="true">01</span>
+          </div>
+        </article>
+
+        <!-- ===== STEP 02 — INSPECTION ===== -->
+        <article class="processus-step processus-step--left px-step px-step--left" id="etape-02" data-step="2" aria-labelledby="step2-title">
+          <div class="processus-step__media px-step__media">
+            <figure class="processus-figure processus-figure--step px-figure px-figure--step" data-reveal>
+              <div class="processus-figure__inner">
+                <img src="../../assets/images/processus/processus-etape-02-inspection.jpg"
+                     alt="Inspection — step 02 of the production process"
+                     width="1000" height="750" loading="lazy" />
+              </div>
+              <figcaption>Inspection — step 02</figcaption>
+            </figure>
+            <span class="px-step__ghost" aria-hidden="true">02</span>
+          </div>
+          <div class="processus-step__body px-step__body" data-reveal>
+            <span class="px-step__kicker">Step 02</span>
+            <h3 id="step2-title" class="px-step__title">Inspection</h3>
+            <p class="px-step__lead">
+              The printed material is checked before continuing the journey.
+              This step helps identify irregularities.
+            </p>
+            <p class="px-step__text">
+              Inspection ensures that the printed elements match the project's
+              expectations. The exact control procedures depend on requirements
+              and internal procedures.
+            </p>
+            <ul class="px-step__notes">
+              <li>Visual verification</li>
+              <li>Detection of irregularities</li>
+              <li>Validation before transformation</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ===== STEP 03 — LAMINATION (panoramic) ===== -->
+        <article class="processus-step processus-step--panoramic px-step px-step--pano" id="etape-03" data-step="3" aria-labelledby="step3-title">
+          <figure class="processus-figure processus-figure--panoramic px-figure px-figure--pano" data-reveal>
+            <div class="processus-figure__inner">
+              <img src="../../assets/images/processus/processus-etape-03-laminage.jpg"
+                   alt="Lamination — step 03 of the production process"
+                   width="1600" height="700" loading="lazy" />
+            </div>
+            <figcaption>Lamination — step 03</figcaption>
+          </figure>
+          <div class="px-step__body px-step__body--pano" data-reveal>
+            <span class="px-step__kicker">Step 03</span>
+            <h3 id="step3-title" class="px-step__title">Lamination</h3>
+            <p class="px-step__lead">
+              The printed layers are assembled to form a coherent medium
+              suited to the product.
+            </p>
+            <p class="px-step__text">
+              Lamination produces a stable and homogeneous structure,
+              ready for the following steps. The specifications depend on
+              the product and the associated technical choices.
+            </p>
+            <ul class="px-step__notes">
+              <li>Assembly of layers</li>
+              <li>Stabilized medium</li>
+              <li>Structural consistency of the product</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ===== STEP 04 — REWINDING (asymmetric) ===== -->
+        <article class="processus-step processus-step--asym px-step px-step--asym" id="etape-04" data-step="4" aria-labelledby="step4-title">
+          <div class="processus-step__body px-step__body" data-reveal>
+            <span class="px-step__kicker">Step 04</span>
+            <h3 id="step4-title" class="px-step__title">Rewinding<br /><small>Rewinding</small></h3>
+            <p class="px-step__lead">
+              The medium is rewound onto a roll to facilitate the rest of the
+              journey and prepare the transformation operations.
+            </p>
+            <p class="px-step__text">
+              Rewinding organizes the material in a format suited to
+              the rest of the process. This step contributes to the overall
+              smoothness of the following operations.
+            </p>
+            <ul class="px-step__notes">
+              <li>Material preparation</li>
+              <li>Format suited to what follows</li>
+              <li>Organization of the production flow</li>
+            </ul>
+          </div>
+          <div class="processus-step__media px-step__media">
+            <figure class="processus-figure processus-figure--step-alt px-figure px-figure--step-alt" data-reveal>
+              <div class="processus-figure__inner">
+                <img src="../../assets/images/processus/processus-etape-04-rebobinage.jpg"
+                     alt="Rewinding — step 04 of the production process"
+                     width="900" height="1100" loading="lazy" />
+              </div>
+              <figcaption>Rewinding — step 04</figcaption>
+            </figure>
+            <span class="px-step__ghost" aria-hidden="true">04</span>
+          </div>
+        </article>
+
+        <!-- ===== STEP 05 — GLUING (immersive) ===== -->
+        <article class="processus-step processus-step--immersive px-step px-step--immersive" id="etape-05" data-step="5" aria-labelledby="step5-title">
+          <div class="px-step__bg" aria-hidden="true">
+            <img src="../../assets/images/processus/processus-etape-05-collage.jpg"
+                 alt="" width="1600" height="900" loading="lazy" />
+          </div>
+          <div class="px-step__body--immersive" data-reveal>
+            <span class="px-step__kicker px-step__kicker--light">Step 05</span>
+            <h3 id="step5-title" class="px-step__title px-step__title--light">Gluing</h3>
+            <p class="px-step__lead px-step__lead--light">
+              The required layers and elements are assembled to
+              form the final structure of the product.
+            </p>
+            <p class="px-step__text px-step__text--light">
+              Gluing joins the components of the medium according to the
+              project's specifications. This operation is a key step
+              in structuring the final product.
+            </p>
+            <ul class="px-step__notes px-step__notes--light">
+              <li>Assembly of components</li>
+              <li>Product structuring</li>
+              <li>Key operation of the journey</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ===== STEP 06 — SLITTING (stacked card) ===== -->
+        <article class="processus-step processus-step--stacked px-step px-step--stacked" id="etape-06" data-step="6" aria-labelledby="step6-title">
+          <div class="processus-step__media px-step__media">
+            <figure class="processus-figure processus-figure--stacked px-figure px-figure--stacked" data-reveal>
+              <div class="processus-figure__inner">
+                <img src="../../assets/images/processus/processus-etape-06-decoupe.jpg"
+                     alt="Slitting — step 06 of the production process"
+                     width="1000" height="1200" loading="lazy" />
+              </div>
+              <figcaption>Slitting — step 06</figcaption>
+            </figure>
+            <div class="px-figure--stacked-mini" aria-hidden="true">
+              <div class="processus-figure__inner">
+                <img src="../../assets/images/processus/processus-etape-06-decoupe.jpg"
+                     alt="" width="600" height="600" loading="lazy" />
+              </div>
+            </div>
+            <span class="px-step__ghost" aria-hidden="true">06</span>
+          </div>
+          <div class="processus-step__body px-step__body" data-reveal>
+            <span class="px-step__kicker">Step 06</span>
+            <h3 id="step6-title" class="px-step__title">Slitting<br /><small>Slitting</small></h3>
+            <p class="px-step__lead">
+              The medium is cut to the dimensions required for the product
+              and its final use.
+            </p>
+            <p class="px-step__text">
+              Slitting transforms the medium into suitable formats. The
+              dimensions depend on the product, its application and the
+              project's constraints.
+            </p>
+            <ul class="px-step__notes">
+              <li>Suitable formats</li>
+              <li>Dimensions according to product</li>
+              <li>Preparation of the final format</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- ===== STEP 07 — POUCHING (vertical) ===== -->
+        <article class="processus-step processus-step--vertical px-step px-step--vertical" id="etape-07" data-step="7" aria-labelledby="step7-title">
+          <div class="processus-step__body px-step__body" data-reveal>
+            <span class="px-step__kicker">Step 07</span>
+            <h3 id="step7-title" class="px-step__title">Pouching<br /><small>Pouching</small></h3>
+            <p class="px-step__lead">
+              The material is transformed into pouches or bags according to
+              the expected format and presentation.
+            </p>
+            <p class="px-step__text">
+              Pouching produces a shape suited to the final product.
+              Specifications vary according to the type of pouch,
+              format and project needs.
+            </p>
+            <ul class="px-step__notes">
+              <li>Suitable shapes and formats</li>
+              <li>Product presentation</li>
+              <li>Specifications according to project</li>
+            </ul>
+          </div>
+          <div class="processus-step__media px-step__media">
+            <figure class="processus-figure processus-figure--vertical px-figure px-figure--vertical" data-reveal>
+              <div class="processus-figure__inner">
+                <img src="../../assets/images/processus/processus-etape-07-pouching.jpg"
+                     alt="Pouching — step 07 of the production process"
+                     width="900" height="1100" loading="lazy" />
+              </div>
+              <figcaption>Pouching — step 07</figcaption>
+            </figure>
+            <span class="px-step__ghost" aria-hidden="true">07</span>
+          </div>
+        </article>
+
+        <!-- ===== STEP 08 — PACKAGING (final) ===== -->
+        <article class="processus-step processus-step--final px-step px-step--final" id="etape-08" data-step="8" aria-labelledby="step8-title">
+          <div class="px-step__final-inner" data-reveal>
+            <span class="px-step__kicker">Step 08</span>
+            <h3 id="step8-title" class="px-step__title px-step__title--final">
+              Packaging<br /><small>Final preparation</small>
+            </h3>
+            <p class="px-step__lead px-step__lead--final">
+              The product is prepared for delivery and handover to the client,
+              in line with the expected formats and presentation.
+            </p>
+            <div class="px-step__final-grid">
+              <div class="px-step__final-item">
+                <span class="px-step__final-num">A</span>
+                <h4>Preparation</h4>
+                <p>Organizing the product according to the expected formats.</p>
+              </div>
+              <div class="px-step__final-item">
+                <span class="px-step__final-num">B</span>
+                <h4>Packaging</h4>
+                <p>Final shaping and preparation for handover.</p>
+              </div>
+              <div class="px-step__final-item">
+                <span class="px-step__final-num">C</span>
+                <h4>Handover</h4>
+                <p>The product is ready to be delivered to the client.</p>
+              </div>
+            </div>
+            <figure class="processus-figure processus-figure--final px-figure px-figure--final" data-reveal>
+              <div class="processus-figure__inner">
+                <img src="../../assets/images/processus/processus-etape-08-conditionnement.jpg"
+                     alt="Final packaging — step 08 of the production process"
+                     width="1600" height="800" loading="lazy" />
+              </div>
+              <figcaption>Final packaging — step 08</figcaption>
+            </figure>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CONCLUSION
+         ===================================================== -->
+    <section class="px-conclusion" aria-labelledby="px-conclusion-title">
+      <div class="container px-conclusion__inner" data-reveal>
+        <span class="px-chapter-tag px-chapter-tag--light">
+          <span class="px-chapter-tag__num">03</span>
+          <span class="px-chapter-tag__label">Conclusion</span>
+        </span>
+        <h2 id="px-conclusion-title" class="px-conclusion__title">
+          A controlled process<br />for a <em>structured</em> result.
+        </h2>
+        <p class="px-conclusion__text">
+          Each step contributes to the product's progression, from printed
+          material to final packaging. An organization designed for
+          consistency and coherence throughout the journey.
+        </p>
+        <div class="px-conclusion__actions">
+          <a href="../solutions/solutions.html" class="px-btn px-btn--primary px-btn--lg">Discover the solutions</a>
+          <a href="../contact/contact.html" class="px-btn px-btn--ghost px-btn--lg">Contact us</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER (UNCHANGED) ============ -->
+  <footer class="processus-footer">
+    <div class="container processus-footer__grid">
+      <div class="processus-footer__brand">
+        <a href="../../index.html" class="processus-brand processus-brand--footer">
+          <span class="processus-brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24"><path d="M16 2l3.6 8.4L28 12l-6.6 5.6L23.4 26 16 21.4 8.6 26l2-8.4L4 12l8.4-1.6z" fill="currentColor"/></svg>
+          </span>
+          <span class="processus-brand__text">Star<em>Labels</em></span>
+        </a>
+        <p>Precision printing, labels and packaging for demanding brands.</p>
+      </div>
+
+      <nav class="processus-footer__col" aria-label="Footer navigation — Company">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="../entreprise/entreprise.html">About</a></li>
+          <li><a href="processus.html">Process</a></li>
+          <li><a href="../qualite/qualite.html">Quality</a></li>
+          <li><a href="../environnement/environnement.html">Environment</a></li>
+        </ul>
+      </nav>
+
+      <nav class="processus-footer__col" aria-label="Footer navigation — Solutions">
+        <h4>Solutions</h4>
+        <ul>
+          <li><a href="../solutions/solutions.html">Labels & tags</a></li>
+          <li><a href="../solutions/solutions.html">Packaging & films</a></li>
+          <li><a href="../solutions/solutions.html">Custom pouches</a></li>
+          <li><a href="../solutions/solutions.html">Custom</a></li>
+        </ul>
+      </nav>
+
+      <div class="processus-footer__col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="../contact/contact.html">Contact form</a></li>
+          <li><a href="mailto:contact@starlabels.com">contact@starlabels.com</a></li>
+          <li><a href="../contact/contact.html">Request a quote</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container processus-footer__bottom">
+      <p>© <span id="processusYear"></span> Star Labels. All rights reserved.</p>
+      <p class="processus-footer__legal">
+        <a href="#">Legal notice</a>
+        <a href="#">Privacy</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="processus.js" defer></script>
+</body>
+</html>
